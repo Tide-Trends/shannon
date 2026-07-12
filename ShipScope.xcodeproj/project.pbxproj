@@ -1,0 +1,392 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* ShipScopeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000001 /* ShipScopeApp.swift */; };
+		A10000010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000002 /* ContentView.swift */; };
+		A10000010000000000000003 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000003 /* AppConfig.swift */; };
+		A10000010000000000000004 /* Ship.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000004 /* Ship.swift */; };
+		A10000010000000000000005 /* AxiomGeoJSON.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000005 /* AxiomGeoJSON.swift */; };
+		A10000010000000000000006 /* LocationHeadingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000006 /* LocationHeadingService.swift */; };
+		A10000010000000000000007 /* CameraService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000007 /* CameraService.swift */; };
+		A10000010000000000000008 /* ShipDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000008 /* ShipDataService.swift */; };
+		A10000010000000000000009 /* GeographicMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000009 /* GeographicMath.swift */; };
+		A1000001000000000000000A /* BearingMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000001000000000000000A /* BearingMatcher.swift */; };
+		A1000001000000000000000B /* SpotterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000001000000000000000B /* SpotterViewModel.swift */; };
+		A1000001000000000000000C /* PermissionRequestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000001000000000000000C /* PermissionRequestView.swift */; };
+		A1000001000000000000000D /* CameraSpotterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000001000000000000000D /* CameraSpotterView.swift */; };
+		A1000001000000000000000E /* ShipOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000001000000000000000E /* ShipOverlayView.swift */; };
+		A1000001000000000000000F /* ShipDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000001000000000000000F /* ShipDetailView.swift */; };
+		A10000010000000000000010 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000010 /* SettingsView.swift */; };
+		A10000010000000000000011 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000011 /* Assets.xcassets */; };
+		A10000010000000000000012 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000012 /* PrivacyInfo.xcprivacy */; };
+		A10000010000000000000013 /* AISDateParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000013 /* AISDateParser.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000010000000000000001 /* ShipScopeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShipScopeApp.swift; sourceTree = "<group>"; };
+		A20000010000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000010000000000000003 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		A20000010000000000000004 /* Ship.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ship.swift; sourceTree = "<group>"; };
+		A20000010000000000000005 /* AxiomGeoJSON.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AxiomGeoJSON.swift; sourceTree = "<group>"; };
+		A20000010000000000000006 /* LocationHeadingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationHeadingService.swift; sourceTree = "<group>"; };
+		A20000010000000000000007 /* CameraService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraService.swift; sourceTree = "<group>"; };
+		A20000010000000000000008 /* ShipDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShipDataService.swift; sourceTree = "<group>"; };
+		A20000010000000000000009 /* GeographicMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographicMath.swift; sourceTree = "<group>"; };
+		A2000001000000000000000A /* BearingMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BearingMatcher.swift; sourceTree = "<group>"; };
+		A2000001000000000000000B /* SpotterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotterViewModel.swift; sourceTree = "<group>"; };
+		A2000001000000000000000C /* PermissionRequestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionRequestView.swift; sourceTree = "<group>"; };
+		A2000001000000000000000D /* CameraSpotterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraSpotterView.swift; sourceTree = "<group>"; };
+		A2000001000000000000000E /* ShipOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShipOverlayView.swift; sourceTree = "<group>"; };
+		A2000001000000000000000F /* ShipDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShipDetailView.swift; sourceTree = "<group>"; };
+		A20000010000000000000010 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A20000010000000000000011 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000010000000000000013 /* AISDateParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AISDateParser.swift; sourceTree = "<group>"; };
+		A20000010000000000000012 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A20000010000000000000020 /* ShipScope.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShipScope.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000010000000000000002 /* ShipScope */,
+				A40000010000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000010000000000000002 /* ShipScope */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000001 /* ShipScopeApp.swift */,
+				A20000010000000000000002 /* ContentView.swift */,
+				A40000010000000000000004 /* Config */,
+				A40000010000000000000005 /* Models */,
+				A40000010000000000000006 /* Services */,
+				A40000010000000000000007 /* Utilities */,
+				A40000010000000000000008 /* ViewModels */,
+				A40000010000000000000009 /* Views */,
+				A20000010000000000000011 /* Assets.xcassets */,
+				A20000010000000000000012 /* PrivacyInfo.xcprivacy */,
+			);
+			path = ShipScope;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000020 /* ShipScope.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000004 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000003 /* AppConfig.swift */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000004 /* Ship.swift */,
+				A20000010000000000000005 /* AxiomGeoJSON.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000006 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000006 /* LocationHeadingService.swift */,
+				A20000010000000000000007 /* CameraService.swift */,
+				A20000010000000000000008 /* ShipDataService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000007 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000009 /* GeographicMath.swift */,
+				A2000001000000000000000A /* BearingMatcher.swift */,
+				A20000010000000000000013 /* AISDateParser.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000008 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A2000001000000000000000B /* SpotterViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A40000010000000000000009 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A2000001000000000000000C /* PermissionRequestView.swift */,
+				A2000001000000000000000D /* CameraSpotterView.swift */,
+				A2000001000000000000000E /* ShipOverlayView.swift */,
+				A2000001000000000000000F /* ShipDetailView.swift */,
+				A20000010000000000000010 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000010000000000000001 /* ShipScope */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A70000010000000000000003 /* Build configuration list for PBXNativeTarget "ShipScope" */;
+			buildPhases = (
+				A50000010000000000000002 /* Sources */,
+				A30000010000000000000001 /* Frameworks */,
+				A50000010000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShipScope;
+			productName = ShipScope;
+			productReference = A20000010000000000000020 /* ShipScope.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A60000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					A50000010000000000000001 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = A70000010000000000000001 /* Build configuration list for PBXProject "ShipScope" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40000010000000000000001;
+			productRefGroup = A40000010000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000010000000000000001 /* ShipScope */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A50000010000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000011 /* Assets.xcassets in Resources */,
+				A10000010000000000000012 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A50000010000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* ShipScopeApp.swift in Sources */,
+				A10000010000000000000002 /* ContentView.swift in Sources */,
+				A10000010000000000000003 /* AppConfig.swift in Sources */,
+				A10000010000000000000004 /* Ship.swift in Sources */,
+				A10000010000000000000005 /* AxiomGeoJSON.swift in Sources */,
+				A10000010000000000000006 /* LocationHeadingService.swift in Sources */,
+				A10000010000000000000007 /* CameraService.swift in Sources */,
+				A10000010000000000000008 /* ShipDataService.swift in Sources */,
+				A10000010000000000000009 /* GeographicMath.swift in Sources */,
+				A1000001000000000000000A /* BearingMatcher.swift in Sources */,
+				A10000010000000000000013 /* AISDateParser.swift in Sources */,
+				A1000001000000000000000B /* SpotterViewModel.swift in Sources */,
+				A1000001000000000000000C /* PermissionRequestView.swift in Sources */,
+				A1000001000000000000000D /* CameraSpotterView.swift in Sources */,
+				A1000001000000000000000E /* ShipOverlayView.swift in Sources */,
+				A1000001000000000000000F /* ShipDetailView.swift in Sources */,
+				A10000010000000000000010 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A80000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A80000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A80000010000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ShipScope;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
+				INFOPLIST_KEY_NSCameraUsageDescription = "ShipScope uses the camera as a viewfinder so you can aim at vessels on the water.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "ShipScope needs your location to find nearby ships and calculate which vessel you are looking at.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "ShipScope uses the device compass to determine which direction you are facing.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shipscope.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A80000010000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ShipScope;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
+				INFOPLIST_KEY_NSCameraUsageDescription = "ShipScope uses the camera as a viewfinder so you can aim at vessels on the water.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "ShipScope needs your location to find nearby ships and calculate which vessel you are looking at.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "ShipScope uses the device compass to determine which direction you are facing.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shipscope.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A70000010000000000000001 /* Build configuration list for PBXProject "ShipScope" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000010000000000000001 /* Debug */,
+				A80000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A70000010000000000000003 /* Build configuration list for PBXNativeTarget "ShipScope" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000010000000000000003 /* Debug */,
+				A80000010000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A60000010000000000000001 /* Project object */;
+}
